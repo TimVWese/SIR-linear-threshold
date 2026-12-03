@@ -1,6 +1,12 @@
 # SIR - Linear Threshold epidemics
 
-Companion code to [Epidemic risk perception and social interactions lead to awareness cascades on multiplex networks](https://arxiv.org/abs/2404.16466).
+Companion code to [Epidemic risk perception and social interactions lead to awareness cascades on multiplex networks](https://iopscience.iop.org/article/10.1088/2632-072X/adb897).
+
+## Citation
+
+If used, please cite:
+
+Van Wesemael, T., Rocha, L. E., & Baetens, J. M. (2025). Epidemic risk perception and social interactions lead to awareness cascades on multiplex networks. *Journal of Physics: Complexity*, 6(1), 015011.
 
 ## Dependencies
 
